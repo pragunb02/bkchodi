@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8f5">
+<title>A few things I need to complain about...</title>
+<style>
+:root{--ink:#493b40;--muted:#88777d;--pink:#f4cbd2;--rose:#c8798c;--cream:#fff8f5;--lav:#eee8f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+main{width:min(760px,100%);margin:auto;padding:24px 22px 70px}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;padding:50px 12px}
+.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(40px,8vw,70px);font-weight:400;line-height:1.05;letter-spacing:-.045em;margin:20px 0}
+h2{font-size:clamp(30px,6vw,43px);font-weight:400;line-height:1.15;letter-spacing:-.03em;margin:10px 0 18px}
+p{font-size:17px}.intro{max-width:500px;color:#75666c}
+button{border:0;border-radius:40px;padding:14px 22px;background:var(--ink);color:white;font:13px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;margin-top:22px;transition:transform .2s,background .2s}
+button:hover{transform:translateY(-2px);background:#72525d}
+section{padding:76px 0;border-top:1px solid #eadfe0}
+.section-no{font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+.card{background:white;border:1px solid #f0e5e5;border-radius:22px;padding:25px 25px;margin:22px 0;box-shadow:0 12px 35px #65424a0a}
+.card p{margin-bottom:0}.tag{display:inline-block;border-radius:30px;background:#f9edf0;color:#a65f73;padding:5px 10px;font:10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.jaipur{background:linear-gradient(135deg,#f5d7c9,#f7e9df 52%,#eee5f1);border-radius:24px;padding:38px 25px;text-align:center;margin:25px 0}
+.jaipur .sun{font-size:35px}.jaipur p{max-width:480px;margin:12px auto 0}
+.quote{font-size:clamp(23px,4vw,31px);line-height:1.45;font-style:italic}
+.small{font:12px Arial,sans-serif;color:var(--muted);letter-spacing:.03em}
+.final{text-align:center;padding:75px 18px 30px}
+.final .heart{font-size:26px;color:var(--rose)}
+.reveal{display:none;margin:22px auto 0;max-width:420px;background:#fff;border:1px solid #f0e5e5;border-radius:20px;padding:24px;font-size:22px}
+.reveal.show{display:block;animation:pop .35s ease}
+.spark{position:absolute;color:#d69aaa;opacity:.75;font-size:18px;animation:float 4s ease-in-out infinite}
+.s1{top:18%;left:12%}.s2{top:28%;right:10%;animation-delay:1s}.s3{bottom:20%;left:20%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-12px) rotate(12deg)}}@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+footer{text-align:center;color:#aa999e;font:11px Arial,sans-serif;padding:30px 0 0}
+@media(min-width:700px){main{padding-left:45px;padding-right:45px}.card{padding:30px 34px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span>
+    <div class="eyebrow">a tiny note for you, Bhumi</div>
+    <h1>Well, look who's<br>back on my screen.</h1>
+    <p class="intro">First things first, I hope Jaipur was lovely. Hope you had the best time with your family, saw beautiful places, ate good food, and came back with a camera roll that Instagram is going to hear a lot about.</p>
+    <button onclick="document.querySelector('#complaints').scrollIntoView({behavior:'smooth'})">Okay, now my complaints ↓</button>
+  </header>
+
+  <section id="complaints">
+    <div class="section-no">01 / the official complaint desk</div>
+    <h2>I have a few things to address.</h2>
+    <div class="jaipur"><div class="sun">☼</div><div class="eyebrow">Jaipur, you were lovely. But...</div><p>Some of your recent content has raised serious concerns with the management.</p></div>
+    <div class="card">
+      <span class="tag">Complaint no. 001</span>
+      <h2 style="font-size:29px;margin-top:14px">The solo couple reel incident.</h2>
+      <p>Excuse me??? You made a <b>COUPLE reel ALONE?</b></p>
+      <p>I am genuinely very disappointed. Such a beautiful opportunity, and one very important cast member was missing from the frame.</p>
+      <p>I hope you understand the seriousness of this situation. The casting department needs to do better next time.</p>
+      <p class="small">Severity: Extremely serious. (Not really.)</p>
+    </div>
+    <div class="card">
+      <span class="tag">Complaint no. 002</span>
+      <h2 style="font-size:29px;margin-top:14px">Instagram is not helping.</h2>
+      <p>It's very unfortunate that Instagram doesn't have a dislike button.</p>
+      <p>Because despite being so disappointed with you, I have no option but to like your stories, admire your pictures, and appreciate your posts.</p>
+      <p>I would like to formally register that I very much dislike you.</p>
+      <p><b>Very much.</b></p>
+      <p class="small">(Please keep posting, though.)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-no">02 / one small serious thing</div>
+    <h2>Not every page has to be perfect.</h2>
+    <div class="card" style="background:#fbf5f7;padding:30px">
+      <div class="quote">“Trust isn't about never having reasons to doubt. It's about choosing to understand, communicate, and rebuild when things don't go as planned.”</div>
+      <p class="small">— Esther Perel &amp; Mary Alice Miller</p><p class="small">From “Want to Build Trust in Your Relationship? Take Risks”</p>
+    </div>
+    <p style="color:#75666c">I think the good things are built slowly: with honesty, patience, a little understanding, and the willingness to make things better. One difficult moment doesn't have to decide what the whole story becomes.</p>
+  </section>
+
+  <section class="final">
+    <div class="section-no">03 / anyway...</div>
+    <div class="heart">♡</div>
+    <h2>Some things would just be nicer with you, Bhumi.</h2>
+    <p class="intro" style="margin:0 auto;max-width:500px">The trips, the silly reels, the random little plans, the pictures that need retaking, and all the ordinary moments in between. I'd much rather experience those things with you than just hear about them afterwards.</p>
+    <p class="intro" style="margin:18px auto 0">So next time there's a couple reel, please make sure the casting department does its job properly.</p>
+    <button onclick="document.getElementById('secret').classList.toggle('show')">One last thing...</button>
+    <div id="secret" class="reveal">I still very much dislike you, Bhumika.<br><span style="font-size:15px">Likewise, Bhumi. Likewise. ✨</span></div>
+  </section>
+  <footer>made with a little teasing, and a little too much fondness ♡</footer>
+</main>
+</body>
+</html>
